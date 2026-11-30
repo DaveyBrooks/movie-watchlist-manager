@@ -6,7 +6,7 @@ A responsive client-side web application built for the **Web Development Client 
 Movie Watchlist Manager helps users discover movies, keep track of what they want to watch, and log personal ratings and reviews.
 
 ### Key Features
-- **Movie Search (OMDb API):** Search for movies by title and view posters, release years, and details dynamically.
+- **Movie Search (TMDb API):** Search for movies by title and view posters, release years, and details dynamically.
 - **Watchlist Management:** Add movies from search results or manually, mark titles as watched, and remove movies from the list.
 - **Favourites & Stats:** Filter saved movies by favourites or genre, and view quick dashboard stats (total movies, watched count, average rating).
 - **Custom Movie & Review Form:** Add custom entries and reviews with client-side form validation using **jQuery Validation**.
