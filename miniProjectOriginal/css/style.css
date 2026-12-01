@@ -133,6 +133,78 @@ label.error {
     margin-bottom: 10px;
 }
 
+/* About page layout */
+.about-intro {
+    background-color: #f8fafc;
+    border-left: 4px solid #1e293b;
+    padding: 16px 20px;
+    border-radius: 4px;
+    margin-bottom: 24px;
+}
+
+.about-intro p {
+    margin-bottom: 0;
+}
+
+.feature-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 12px;
+    margin-bottom: 10px;
+}
+
+.feature-card {
+    width: 49%;
+    margin-bottom: 15px;
+    background-color: #f8fafc;
+    border: 1px solid #cccccc;
+    border-top: 3px solid #1e293b;
+    border-radius: 6px;
+    padding: 16px;
+}
+
+.feature-card h3 {
+    font-size: 16px;
+    color: #1e293b;
+    margin-bottom: 6px;
+}
+
+.feature-card p {
+    font-size: 14px;
+    color: #444444;
+    margin-bottom: 0;
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+    margin-bottom: 14px;
+}
+
+.tech-tag {
+    background-color: #e2e8f0;
+    color: #1e293b;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.team-heading {
+    margin-top: 22px;
+}
+
+.team-box {
+    background-color: #f8fafc;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    padding: 16px 16px 6px 16px;
+    margin-top: 10px;
+}
+
 /* Footer */
 footer {
     text-align: center;
@@ -144,7 +216,8 @@ footer {
 
 /* Mobile responsive layout */
 @media (max-width: 768px) {
-    .movie-card {
+    .movie-card,
+    .feature-card {
         width: 100%;
     }
 
