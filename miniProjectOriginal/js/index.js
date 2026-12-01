@@ -1,4 +1,4 @@
-//wait until htmlis fully loaded
+//wait until html is fully loaded
 document.addEventListener("DOMContentLoaded", function () {
     displayStats();
 });
