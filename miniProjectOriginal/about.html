@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Movie Watchlist Manager</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Movie Watchlist Manager</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="search.html">Search</a>
+            <a href="watchlist.html">Watchlist</a>
+            <a href="favourites.html">Favourites</a>
+            <a href="add-movie.html">Add Movie</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-intro">
+            <h2>About Movie Watchlist Manager</h2>
+            <p>
+                Movie Watchlist Manager is a client-side web application built to help users
+                discover films, track what they want to watch next, and keep a curated list of
+                their all-time favourites in one place.
+            </p>
+        </section>
+
+        <h2>Core Features</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>Live Movie Search</h3>
+                <p>Search films by title with live poster artwork and release dates pulled from TMDB.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Personal Watchlist</h3>
+                <p>Save films you plan to watch next and clear them out once you have seen them.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Favourites Collection</h3>
+                <p>Keep your top-rated picks organised separately from your regular watch queue.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Custom Movie Entry</h3>
+                <p>Add your own films manually through the validated Add Movie form.</p>
+            </div>
+        </div>
+
+        <h2>Built With</h2>
+        <div class="tech-tags">
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3 Flexbox</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">localStorage</span>
+            <span class="tech-tag">TMDB REST API</span>
+        </div>
+        <p>
+            All watchlist and favourites data is stored locally in your browser using
+            local storage so your lists stay saved between visits. Search results
+            and posters are powered by
+            <a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">The Movie Database (TMDB)</a>.
+            This product uses the TMDB API but is not endorsed or certified by TMDB.
+        </p>
+
+        <h2 class = "team-heading">Project Team</h2>
+        <div class="team-box">
+            <p><strong>Developers:</strong> David Brooks &amp; Darren John Harmon</p>
+            <p><strong>Module:</strong> Client Side Web Development, TU Dublin</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Movie Watchlist Manager. Powered by TMDB API.</p>
+    </footer>
+
+    <script src="js/about.js"></script>
+</body>
+</html>
