@@ -20,6 +20,9 @@ function displayFavourites() {
             //for testing purposes
             //console.log(movies[i]);
 
+            //Increase the favourite movie count
+            favouriteCount++;
+
             const movie = movies[i];
             
             //Create a div for the movie card
