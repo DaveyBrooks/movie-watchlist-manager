@@ -1,9 +1,26 @@
-document.addEventListener('DOMContentLoaded', displayWatchlist);
+//Display watchlist when the page loads
+document.addEventListener('DOMContentLoaded', function() {
 
-//Retrieve saved movies
+    displayWatchlist();
+
+    //Get the search input
+    const searchInput = document.getElementById("watchlistSearch");
+
+    //Update the watchlist when the user types
+    searchInput.addEventListener("input", displayWatchlist);
+
+});
+
+//Retrieve and display movies matching the search term
 function displayWatchlist() {
 
-    const movies = getMovies();
+    //const movies = getMovies();
+
+    //Retrieve the search term entered by the user
+    const searchTerm = document.getElementById("watchlistSearch").value;
+
+    //Retrieve movies matching the search term
+    const movies = searchSavedMovies(searchTerm);
 
     //For testing purposes
     //console.log(movies);
