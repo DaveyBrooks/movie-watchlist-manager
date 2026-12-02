@@ -28,8 +28,33 @@ function displayWatchlist() {
         img.setAttribute("src", movie.poster);
         img.setAttribute("alt", movie.title);
 
+        //Create the movie title
+        const titleEl = document.createElement("h3");
+        titleEl.textContent = movie.title;
+
+        //Create the release year
+        const yearEl = document.createElement("p");
+        yearEl.textContent = "Year: " + movie.year;
+
+        //Create the genre
+        const genreEl = document.createElement("p");
+        genreEl.textContent = "Genre: " + movie.genre;
+
+        //Create the rating
+        const ratingEl = document.createElement("p");
+        ratingEl.textContent = "Rating: " + movie.rating;
+
+        //Create the movie status
+        const statusEl = document.createElement("p");
+        statusEl.textContent = "Status: " + movie.status;
+
         //Add all elements to the movie card
         card.appendChild(img);
+        card.appendChild(titleEl);
+        card.appendChild(yearEl);
+        card.appendChild(genreEl);
+        card.appendChild(ratingEl);
+        card.appendChild(statusEl);
 
         //Display the movie card on the page
         watchlistList.appendChild(card);
