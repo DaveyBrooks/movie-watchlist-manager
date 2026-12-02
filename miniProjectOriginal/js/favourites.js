@@ -46,12 +46,26 @@ function displayFavourites() {
             const ratingEl = document.createElement("p");
             ratingEl.textContent = "Rating: " + movie.rating;
 
+            //Create the remove from favourites button
+            const removeBtn = document.createElement("button");
+            removeBtn.textContent = "Remove from Favourites";
+            removeBtn.className = "btn-delete";
+
+            //Remove the movie from favourites when clicked
+            removeBtn.addEventListener("click", function() {
+
+                toggleFavourite(movie.id);
+                displayFavourites();
+
+            });
+
             //Add all elements to the movie card
             card.appendChild(img);
             card.appendChild(titleEl);
             card.appendChild(yearEl);
             card.appendChild(genreEl);
             card.appendChild(ratingEl);
+            card.appendChild(removeBtn);
 
             //Display the movie card on the page
             favouritesList.appendChild(card);
