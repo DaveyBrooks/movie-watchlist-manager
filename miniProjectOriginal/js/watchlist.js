@@ -65,6 +65,8 @@ function displayWatchlist() {
         const statusEl = document.createElement("p");
         statusEl.textContent = "Status: " + movie.status;
 
+        //*****Watched Status Button***** */
+
         //Create the watched status button
         const watchedBtn = document.createElement("button");
 
@@ -87,6 +89,8 @@ function displayWatchlist() {
 
         });
 
+        //*****Favourite Button***** */
+
         //Create the favourite button
         const favouriteBtn = document.createElement("button");
 
@@ -107,7 +111,22 @@ function displayWatchlist() {
             toggleFavourite(movie.id);
             displayWatchlist();
 
-        });   
+        });  
+        
+        //*****Delete Movie Button*****
+
+        //Create the delete movie button
+        const deleteBtn = document.createElement("button");
+        deleteBtn.textContent = "Delete Movie";
+        deleteBtn.className = "btn-delete";
+
+        //Delete the movie when the button is clicked
+        deleteBtn.addEventListener("click", function() {
+
+            deleteMovie(movie.id);
+            displayWatchlist();
+
+        });
 
         //Add all elements to the movie card
         card.appendChild(img);
@@ -118,7 +137,8 @@ function displayWatchlist() {
         card.appendChild(statusEl);
         card.appendChild(watchedBtn);
         card.appendChild(favouriteBtn);
-
+        card.appendChild(deleteBtn);
+        
         //Display the movie card on the page
         watchlistList.appendChild(card);
 
