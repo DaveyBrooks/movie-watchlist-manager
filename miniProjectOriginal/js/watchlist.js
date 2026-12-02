@@ -65,6 +65,28 @@ function displayWatchlist() {
         const statusEl = document.createElement("p");
         statusEl.textContent = "Status: " + movie.status;
 
+        //Create the watched status button
+        const watchedBtn = document.createElement("button");
+
+        //Set the button text based on the current movie status
+        if (movie.status === "Watched") {
+
+            watchedBtn.textContent = "Mark as Want to Watch";
+
+        } else {
+
+            watchedBtn.textContent = "Mark as Watched";
+
+        }//end if
+
+        //Change the movie status when the button is clicked
+        watchedBtn.addEventListener("click", function() {
+
+            toggleWatched(movie.id);
+            displayWatchlist();
+
+        });
+
         //Add all elements to the movie card
         card.appendChild(img);
         card.appendChild(titleEl);
@@ -72,6 +94,7 @@ function displayWatchlist() {
         card.appendChild(genreEl);
         card.appendChild(ratingEl);
         card.appendChild(statusEl);
+        card.appendChild(watchedBtn);
 
         //Display the movie card on the page
         watchlistList.appendChild(card);
@@ -79,3 +102,4 @@ function displayWatchlist() {
     }//end for
 
 }//end function
+
