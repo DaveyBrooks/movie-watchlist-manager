@@ -1,7 +1,7 @@
 //Display favourites when the page loads
 document.addEventListener('DOMContentLoaded', displayFavourites);
 
-//Retrieve saved movies and find favourites
+//Retrieve saved movies and display favourites
 function displayFavourites() {
 
     const movies  = getMovies();
@@ -19,21 +19,41 @@ function displayFavourites() {
 
             const movie = movies[i];
             
-            // Create a div for the movie card
+            //Create a div for the movie card
             const card = document.createElement("div");
 
-            // Apply the existing movie card CSS styling
+            //Apply the existing movie card CSS styling
             card.className = "movie-card";
 
-            // Create the movie poster
+            //Create the movie poster
             const img = document.createElement("img");
             img.setAttribute("src", movie.poster);
             img.setAttribute("alt", movie.title);
 
-            // Add all elements to the movie card
-            card.appendChild(img);
+            //Create the movie title
+            const titleEl = document.createElement("h3");
+            titleEl.textContent = movie.title;
 
-            // Display the movie card on the page
+            //Create the release year
+            const yearEl = document.createElement("p");
+            yearEl.textContent = "Year: " + movie.year;
+
+            //Create the genre
+            const genreEl = document.createElement("p");
+            genreEl.textContent = "Genre: " + movie.genre;
+
+            //Create the rating
+            const ratingEl = document.createElement("p");
+            ratingEl.textContent = "Rating: " + movie.rating;
+
+            //Add all elements to the movie card
+            card.appendChild(img);
+            card.appendChild(titleEl);
+            card.appendChild(yearEl);
+            card.appendChild(genreEl);
+            card.appendChild(ratingEl);
+
+            //Display the movie card on the page
             favouritesList.appendChild(card);
 
         }//end if
