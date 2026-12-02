@@ -87,6 +87,28 @@ function displayWatchlist() {
 
         });
 
+        //Create the favourite button
+        const favouriteBtn = document.createElement("button");
+
+        //Set the button text based on the favourite status
+        if (movie.favourite === true) {
+
+            favouriteBtn.textContent = "Remove from Favourites";
+
+        } else {
+
+            favouriteBtn.textContent = "Add to Favourites";
+
+        }//end else
+
+         //Change the favourite status when the button is clicked
+        favouriteBtn.addEventListener("click", function() {
+
+            toggleFavourite(movie.id);
+            displayWatchlist();
+
+        });   
+
         //Add all elements to the movie card
         card.appendChild(img);
         card.appendChild(titleEl);
@@ -95,6 +117,7 @@ function displayWatchlist() {
         card.appendChild(ratingEl);
         card.appendChild(statusEl);
         card.appendChild(watchedBtn);
+        card.appendChild(favouriteBtn);
 
         //Display the movie card on the page
         watchlistList.appendChild(card);
