@@ -10,6 +10,9 @@ function displayFavourites() {
     // Clear existing movie cards
     favouritesList.innerHTML = "";
 
+    //Count the number of favourite movies to use to display no favourites message if there are no favourites
+    let favouriteCount = 0;
+
     for (let i = 0; i < movies.length; i++) {
 
         if (movies[i].favourite === true) {
@@ -73,5 +76,14 @@ function displayFavourites() {
         }//end if
 
     }//end for
+
+     //Display a message if there are no favourite movies
+    if (favouriteCount === 0) {
+
+        const message = document.createElement("p");
+        message.textContent = "You have no favourite movies yet.";
+        favouritesList.appendChild(message);
+
+    }//end if
     
 }//end function
