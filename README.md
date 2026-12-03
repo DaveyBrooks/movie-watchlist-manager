@@ -15,7 +15,7 @@ Movie Watchlist Manager helps users discover movies, keep track of what they wan
 
 ## Pages Included
 - "index.html" – Home page and watchlist summary dashboard
-- "search.html" – Live movie search powered by the OMDb API
+- "search.html" – Live movie search powered by the TMDB API
 - "watchlist.html" – Full saved watchlist with search, filtering, and delete/watched controls
 - "favourites.html" – Filtered view of favourited and top-rated movies
 - "add-movie.html" – Form to manually add a movie or review (jQuery Validation)
@@ -25,7 +25,7 @@ Movie Watchlist Manager helps users discover movies, keep track of what they wan
 - HTML5 & CSS3 (External stylesheets & responsive media queries)
 - Vanilla JavaScript (Functions, Arrays, Objects, DOM Manipulation, Event Listeners, Fetch API / JSON)
 - jQuery & jQuery Validation Plugin
-- [OMDb API](https://www.omdbapi.com/)
+- [OMDb API](https://www.themoviedb.org/)
 
 ## Repository Structure
 - "miniProjectOriginal" – Original working web application developed without Generative AI.
