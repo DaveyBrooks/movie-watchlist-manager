@@ -138,11 +138,31 @@ function displayWatchlist() {
         card.appendChild(watchedBtn);
         card.appendChild(favouriteBtn);
         card.appendChild(deleteBtn);
-        
+
         //Display the movie card on the page
         watchlistList.appendChild(card);
 
     }//end for
+
+    //Display a message if no movies are found
+    if (movies.length === 0) {
+
+        const message = document.createElement("p");
+
+        //Check if the watchlist is empty
+        if (getMovies().length === 0) {
+
+            message.textContent = "You have no movies in your watchlist yet.";
+
+        } else {
+
+            message.textContent = "No movies match your search.";
+
+        }//end if
+
+        watchlistList.appendChild(message);
+
+    }//end if
 
 }//end function
 
