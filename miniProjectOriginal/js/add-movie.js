@@ -25,6 +25,35 @@ $(document).ready(function() {
             },
             movieGenre: "Please select a genre.",
             movieRating: "Please select a rating."
+        },
+        submitHandler: function(form) {
+            
+            const title = document.getElementById("movieTitle").value;
+            const year = document.getElementById("movieYear").value;
+            const genre = document.getElementById("movieGenre").value;
+            const rating = document.getElementById("movieRating").value;
+            const status = document.querySelector('input[name="movieStatus"]:checked').value;
+            const favourite = document.getElementById("movieFavourite").checked;
+            const notes = document.getElementById("movieNotes").value;
+
+            const newMovie = {
+                id: Date.now(),
+                title: title,
+                year: year,
+                genre: genre,
+                rating: Number(rating),
+                status: status,
+                favourite: favourite,
+                notes: notes,
+                poster: "images/cinema.jpg"
+            };
+
+            addMovie(newMovie);
+
+            document.getElementById("formMessage").textContent = "Movie added successfully!";
+
+            form.reset();
+
         }
     });
 
