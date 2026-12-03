@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Watchlist - Movie Watchlist Manager</title>
+    <title>Add Movie - Movie Watchlist Manager</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -23,6 +23,73 @@
     </header>
 
     <main>
+
+        <h2>Add Movie</h2>
+
+        <p>Manually add a movie to your watchlist.</p>
+
+        <form id="addMovieForm">
+
+            <div class="form-group">
+                <label for="movieTitle">Movie Title:</label>
+                <input type="text" id="movieTitle" name="movieTitle">
+            </div>
+
+            <div class="form-group">
+                <label for="movieYear">Release Year:</label>
+                <input type="number" id="movieYear" name="movieYear">
+            </div>
+
+            <div class="form-group">
+                <label for="movieGenre">Genre:</label>
+                <select id="movieGenre" name="movieGenre">
+                    <option value="">Select Genre</option>
+                    <option value="Action">Action</option>
+                    <option value="Comedy">Comedy</option>
+                    <option value="Drama">Drama</option>
+                    <option value="Horror">Horror</option>
+                    <option value="Sci-Fi">Sci-Fi</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="movieRating">Rating:</label>
+                <select id="movieRating" name="movieRating">
+                    <option value="">Select Rating</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <p>Watch Status:</p>
+
+                <input type="radio" id="wantToWatch" name="movieStatus" value="Want to Watch" checked>
+                <label for="wantToWatch">Want to Watch</label>
+
+                <input type="radio" id="watched" name="movieStatus" value="Watched">
+                <label for="watched">Watched</label>
+            </div>
+
+            <div class="form-group">
+                <input type="checkbox" id="movieFavourite" name="movieFavourite">
+                <label for="movieFavourite">Add to Favourites</label>
+            </div>
+
+            <div class="form-group">
+                <label for="movieNotes">Notes:</label>
+                <textarea id="movieNotes" name="movieNotes" rows="4"></textarea>
+            </div>
+
+            <button type="submit">Add Movie</button>
+
+        </form> 
+
+        <p id="formMessage"></p>
 
         
     </main>
