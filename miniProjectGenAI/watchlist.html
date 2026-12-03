@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watchlist - Movie Watchlist Manager</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Load shared localStorage helper functions and watchlist page logic -->
+    <script src="js/data.js" defer></script>
+    <script src="js/watchlist.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Site header and consistent navigation menu -->
+    <header>
+        <h1>Movie Watchlist Manager</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="search.html">Search</a>
+            <a href="watchlist.html">My Watchlist</a>
+            <a href="favourites.html">Favourites</a>
+            <a href="add-movie.html">Add Movie</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <!-- Main watchlist content area -->
+    <main>
+        <h2>My Watchlist</h2>
+
+        <!-- Search input to filter saved movies by title -->
+        <label for="watchlistSearch">Search your watchlist:</label>
+        <input type="text" id="watchlistSearch" placeholder="Search movies...">
+
+        <!-- AI Enhancement: Status dropdown to filter saved movies by watch status -->
+        <label for="statusFilter">Filter by status:</label>
+        <select id="statusFilter">
+            <option value="All">All Movies</option>
+            <option value="Want to Watch">Want to Watch</option>
+            <option value="Watched">Watched</option>
+        </select>
+
+        <!-- Empty container where watchlist.js dynamically inserts movie cards -->
+        <div id="watchlistList" class="movie-grid"></div>
+    </main>
+
+    <!-- Page footer -->
+    <footer>
+        <p>&copy; 2026 Movie Watchlist Manager</p>
+    </footer>
+
+</body>
+
+</html>

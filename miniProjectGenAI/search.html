@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search - Movie Watchlist Manager</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/data.js" defer></script>
+    <script src="js/search.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Movie Watchlist Manager</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="search.html">Search</a>
+            <a href="watchlist.html">My Watchlist</a>
+            <a href="favourites.html">Favourites</a>
+            <a href="add-movie.html">Add Movie</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+        <!--Add Inline message area AI generated- can display messages 
+        like empty search warnings/duplicate checks instead of alert() pop ups-->
+        <main>
+        <h2>Search Movies</h2>
+        <label for="apiSearchInput">Enter a movie title:</label>
+        <input type="text" id="apiSearchInput" placeholder="e.g. Batman">
+        <button id="apiSearchBtn" type="button">Search</button>
+        <p id="searchMessage"></p>
+
+        <div id="apiResults" class="movie-grid"></div>
+    </main>
+
+
+    <footer>
+        <p>&copy; 2026 Movie Watchlist Manager</p>
+    </footer>
+
+</body>
+</html>
